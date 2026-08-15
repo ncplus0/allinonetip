@@ -1,0 +1,106 @@
+## Interface: 11507, 11508, 11509
+## Title: AllInOneTip
+## Notes: Combined tooltip info: gathering nodes, drops, vendors (+cost), reputation cost, and which recipes (with skill level range) use the item. Single integrated addon: one Core.lua, one tooltip pipeline, isolated module namespaces, organized by function (Modules/ + Data/) instead of one folder per original addon.
+## Author: Ncplus
+## Version: 3.0.0
+## SavedVariables: VendorInfoDB, VI_NewItemInfo, RecipesDB, Locator_APP_SETTINGS
+## IconTexture: Interface\AddOns\AllInOneTip\Icons\WandAndSword-classic.jpg
+
+Core.lua
+
+# --- Reputation: faction-standing cost for gated recipes ---
+Data\Reputation.lua
+Modules\Reputation.lua
+
+# --- Gathering: nodes for raw materials ---
+Data\Gathering\Herbs.lua
+Data\Gathering\Metals.lua
+Data\Gathering\Leather.lua
+Data\Gathering\Enchanting.lua
+Data\Gathering\Cloth.lua
+Data\Gathering\Elemental.lua
+Data\Gathering\Gems.lua
+Modules\Gathering.lua
+
+# --- Locator: drops / vendors / disenchant / containers / quest rewards ---
+Modules\Locator.lua
+Data\Items\ItemNames.lua
+Data\Locations.lua
+Data\Vendors\VendorNames.lua
+Modules\LocatorSettings.lua
+Modules\LocatorMainFrame.lua
+Modules\LocatorUtilities.lua
+Modules\LocatorDebugLevels.lua
+Modules\LocatorDebugConsole.lua
+Modules\LocatorData.lua
+Modules\LocatorIcons.lua
+Modules\LocatorMapUtils.lua
+Modules\LocatorNavigation.lua
+Modules\LocatorTooltip.lua
+Modules\LocatorCompendium.lua
+Modules\LocatorInit.lua
+
+# --- Tooltips: vendor price, drop source, pattern source ---
+Modules\TooltipsLocalization.lua
+Modules\TooltipsUtils.lua
+Modules\TooltipsTable.lua
+Modules\TooltipsItemInfo.lua
+Data\Items\Alchemy_Info.lua
+Data\Items\Armor_Info.lua
+Data\Items\Bags_Info.lua
+Data\Items\Blacksmithing_Info.lua
+Data\Items\Books_Info.lua
+Data\Items\Cooking_Info.lua
+Data\Items\Enchanting_Info.lua
+Data\Items\Engineering_Info.lua
+Data\Items\FirstAid_Info.lua
+Data\Items\Fishing_Info.lua
+Data\Items\Jewelcrafting_Info.lua
+Data\Items\Jewelry_Info.lua
+Data\Items\Leatherworking_Info.lua
+Data\Items\Mounts_Info.lua
+Data\Items\Pets_Info.lua
+Data\Items\Quest_Info.lua
+Data\Items\Quivers_Info.lua
+Data\Items\Tailoring_Info.lua
+Data\Items\Weapons_Info.lua
+Modules\TooltipsVendorInfo.lua
+Data\Vendors\Alliance.lua
+Data\Vendors\Horde.lua
+Data\Vendors\Neutral.lua
+Data\Vendors\Drops.lua
+Modules\Tooltips.lua
+Modules\TooltipsOptions.lua
+Modules\Tooltips.xml
+
+# --- Recipes: which recipes use the item + skill level range ---
+Modules\Recipes.lua
+Locales\deDE.lua
+Locales\frFR.lua
+Locales\esES.lua
+Locales\ptBR.lua
+Modules\RecipesTemplates.xml
+Data\Recipes\Vanilla\AlchemyData.lua
+Data\Recipes\Vanilla\BlacksmithingData.lua
+Data\Recipes\Vanilla\CookingData.lua
+Data\Recipes\Vanilla\EnchantingData.lua
+Data\Recipes\Vanilla\EngineeringData.lua
+Data\Recipes\Vanilla\FirstAidData.lua
+Data\Recipes\Vanilla\LeatherworkingData.lua
+Data\Recipes\Vanilla\SmeltingData.lua
+Data\Recipes\Vanilla\TailoringData.lua
+Data\Recipes\Vanilla\AlchemySources.lua
+Data\Recipes\Vanilla\BlacksmithingSources.lua
+Data\Recipes\Vanilla\CookingSources.lua
+Data\Recipes\Vanilla\EnchantingSources.lua
+Data\Recipes\Vanilla\EngineeringSources.lua
+Data\Recipes\Vanilla\FirstAidSources.lua
+Data\Recipes\Vanilla\LeatherworkingSources.lua
+Data\Recipes\Vanilla\SmeltingSources.lua
+Data\Recipes\Vanilla\TailoringSources.lua
+Data\Items\Products.lua
+Data\Recipes\Factions.lua
+Modules\RecipesOptions.lua
+Modules\RecipesUI.lua
+Modules\RecipesBrowser.lua
+
